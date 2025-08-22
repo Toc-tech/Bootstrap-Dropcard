@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+header{
+    background-color: #1f332b !important;
+    color: white !important;
+}
+header a{
+    color: white !important;
+}
+.sec1{
+    background-color: #1f332b !important;
+    color: white !important;
+}
+.payment{
+    font-size: 65px;
+}
